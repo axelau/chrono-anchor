@@ -149,9 +149,17 @@
     {
       "year": 1996,
       "file": "data/1996.json",
-      "count": 0,
-      "categories": [],
-      "status": "pending"
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
     },
     {
       "year": 1997,
@@ -186,16 +194,32 @@
     {
       "year": 1999,
       "file": "data/1999.json",
-      "count": 0,
-      "categories": [],
-      "status": "pending"
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
     },
     {
       "year": 2000,
       "file": "data/2000.json",
-      "count": 0,
-      "categories": [],
-      "status": "pending"
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
     },
     {
       "year": 2001,
