@@ -1,0 +1,478 @@
+{
+  "title": "ChronoAnchor",
+  "identity": "時間錨點",
+  "range": {
+    "start": 1990,
+    "end": 2027
+  },
+  "fields": [
+    "id",
+    "year",
+    "month",
+    "region",
+    "category",
+    "title",
+    "summary",
+    "cross_link_hint",
+    "puzzle_keyword",
+    "puzzle_clue"
+  ],
+  "regions": [
+    "HK",
+    "JP",
+    "US",
+    "UK",
+    "EU",
+    "Global"
+  ],
+  "categories": [
+    {
+      "code": "HK_News",
+      "label": "香港時事與社會轉折"
+    },
+    {
+      "code": "HK_Magazines",
+      "label": "香港雜誌創刊/停刊/經典封面與流行文化"
+    },
+    {
+      "code": "Global_News",
+      "label": "日美英歐重大新聞與經濟危機"
+    },
+    {
+      "code": "JP_Gaming",
+      "label": "日本遊戲機發售、主機大戰與經典遊戲"
+    },
+    {
+      "code": "JP_Anime",
+      "label": "日本動畫首播、劇場版與文化現象"
+    },
+    {
+      "code": "IT_Tech",
+      "label": "互聯網演變、軟件、AI 與社交平台"
+    },
+    {
+      "code": "Hardware",
+      "label": "CPU/GPU、手機、隨身聽與消費電子硬件發展"
+    }
+  ],
+  "years": [
+    {
+      "year": 1990,
+      "file": "data/1990.json",
+      "count": 30,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1991,
+      "file": "data/1991.json",
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1992,
+      "file": "data/1992.json",
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1993,
+      "file": "data/1993.json",
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1994,
+      "file": "data/1994.json",
+      "count": 30,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1995,
+      "file": "data/1995.json",
+      "count": 30,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1996,
+      "file": "data/1996.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 1997,
+      "file": "data/1997.json",
+      "count": 29,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1998,
+      "file": "data/1998.json",
+      "count": 30,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 1999,
+      "file": "data/1999.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2000,
+      "file": "data/2000.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2001,
+      "file": "data/2001.json",
+      "count": 29,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2002,
+      "file": "data/2002.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2003,
+      "file": "data/2003.json",
+      "count": 22,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2004,
+      "file": "data/2004.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2005,
+      "file": "data/2005.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2006,
+      "file": "data/2006.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2007,
+      "file": "data/2007.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2008,
+      "file": "data/2008.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2009,
+      "file": "data/2009.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2010,
+      "file": "data/2010.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2011,
+      "file": "data/2011.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2012,
+      "file": "data/2012.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2013,
+      "file": "data/2013.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2014,
+      "file": "data/2014.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2015,
+      "file": "data/2015.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2016,
+      "file": "data/2016.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2017,
+      "file": "data/2017.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2018,
+      "file": "data/2018.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2019,
+      "file": "data/2019.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2020,
+      "file": "data/2020.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2021,
+      "file": "data/2021.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2022,
+      "file": "data/2022.json",
+      "count": 21,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2023,
+      "file": "data/2023.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2024,
+      "file": "data/2024.json",
+      "count": 0,
+      "categories": [],
+      "status": "pending"
+    },
+    {
+      "year": 2025,
+      "file": "data/2025.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2026,
+      "file": "data/2026.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    },
+    {
+      "year": 2027,
+      "file": "data/2027.json",
+      "count": 20,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ev-1991-desert-storm",
+    "year": 1991,
+    "month": 1,
+    "region": "Global",
+    "category": "Global_News",
+    "title": "波斯灣戰爭「沙漠風暴行動」展開",
+    "summary": "以美國為首嘅多國部隊於 1 月 17 日展開「沙漠風暴行動」，空襲伊拉克，旨在將伊拉克軍隊驅離科威特。地面戰隨後迅速結束，成為九十年代初期最受全球電視轉播嘅戰爭。",
+    "cross_link_hint": "同一年尾蘇聯解體，冷戰格局喺呢一年徹底改寫。",
+    "puzzle_keyword": "沙漠風暴",
+    "puzzle_clue": "1991 年將伊拉克趕出科威特嘅軍事行動代號，中文常譯呢四個字"
+  },
+  {
+    "id": "ev-1991-python",
+    "year": 1991,
+    "month": 2,
+    "region": "EU",
+    "category": "IT_Tech",
+    "title": "Python 0.9.0 於荷蘭公開發布",
+    "summary": "荷蘭數學與電腦科學研究中心（CWI）嘅 Guido van Rossum，將 Python 0.9.0 發布到 Usenet 嘅 alt.sources。呢門重視可讀性嘅程式語言，日後成為互聯網同人工智能時代最普及嘅開發工具之一。",
+    "cross_link_hint": "同年夏天，芬蘭學生 Linus Torvalds 亦公布咗另一項改變電腦史嘅開源核心。",
+    "puzzle_keyword": "PYTHON",
+    "puzzle_clue": "呢門程式語言個名嚟自英國喜劇團，唔係嚟自大蛇"
+  },
+  {
+    "id": "ev-1991-sf2",
+    "year": 1991,
+    "month": 3,
+    "region": "JP",
+    "category": "JP_Gaming",
+    "title": "《Street Fighter II》街機版於日本登場",
+    "summary": "Capcom 於 3 月 7 日在日本推出街機作品《Street Fighter II: The World Warrior》。六格必殺同多元角色對戰令街機店大排長龍，亦為往後格鬥遊戲訂下基本法則。",
+    "cross_link_hint": "幾個月後，世嘉刺猬 Sonic 喺 Mega Drive 登場，主機大戰同街機熱潮一齊升溫。",
+    "puzzle_keyword": "SF2",
+    "puzzle_clue": "街機格鬥名作簡稱，春麗同隆同場對打嗰款「街頭霸王」續作"
+  },
+  {
+    "id": "ev-1991-sonic",
+    "year": 1991,
+    "month": 6,
+    "region": "JP",
+    "category": "JP_Gaming",
+    "title": "《Sonic the Hedgehog》Mega Drive 正式發售",
+    "summary": "世嘉於 6 月 23 日推出王牌角色遊戲《Sonic the Hedgehog》，以高速奔跑同彈簧關卡對抗任天堂瑪利歐。藍色刺猬從此成為 Mega Drive 嘅代名詞，亦係九十年代主機大戰嘅招牌符號。",
+    "cross_link_hint": "同年春天街機先有《Street Fighter II》，夏天就輪到世嘉用 Sonic 搶客廳市場。",
+    "puzzle_keyword": "SONIC",
+    "puzzle_clue": "世嘉嗰隻藍色刺蝟、跑得最快嘅代言角色英文名"
+  },
+  {
+    "id": "ev-1991-only-yesterday",
+    "year": 1991,
+    "month": 7,
+    "region": "JP",
+    "category": "JP_Anime",
+    "title": "吉卜力劇場版《兒時的點點滴滴》公映",
+    "summary": "高畑勲執導、宮崎駿擔任製作人嘅《おもひでぽろぽろ》（港譯《兒時的點點滴滴》）於 7 月 20 日在日本上映。作品以上班族女主角回憶鄉下童年，展現吉卜力喺冒險奇幻之外嘅日常人文路線。",
+    "cross_link_hint": "呢部劇場版公映嘅夏天，亦係 Sonic 同 Linux 相繼面世嘅季節。",
+    "puzzle_keyword": "兒時的點點滴滴",
+    "puzzle_clue": "高畑勲 1991 年吉卜力作品港譯名，講女仔返鄉下找回童年回憶"
+  },
+  {
+    "id": "ev-1991-linux",
+    "year": 1991,
+    "month": 8,
+    "region": "EU",
+    "category": "IT_Tech",
+    "title": "Linus Torvalds 公布 Linux 核心",
+    "summary": "芬蘭學生 Linus Torvalds 於 8 月 25 日在 Usenet 討論區公布自己編寫中嘅免費作業系統核心，並於 9 月 17 日公開 0.01 版。Linux 其後結合 GNU 工具，逐步走進伺服器、超級電腦以至今日嘅 Android 設備。",
+    "cross_link_hint": "同年稍早，荷蘭已經公開咗 Python；呢兩樣開源工具日後一齊支撐互聯網基建。",
+    "puzzle_keyword": "LINUX",
+    "puzzle_clue": "芬蘭學生用自己名改嘅作業系統核心，而家 Android 都係用佢演變出嚟"
+  },
+  {
+    "id": "ev-1991-easyfinder",
+    "year": 1991,
+    "month": 9,
+    "region": "HK",
+    "category": "HK_Magazines",
+    "title": "《壹本便利》創刊成為年輕人潮流讀物",
+    "summary": "黎智英旗下《壹本便利》（Easy Finder）於 9 月 13 日出版第 1 期，最初係《壹週刊》嘅免費別冊，面向年輕打工族同學生，介紹進修、兼職同消費情報。佢後來獨立成刊，成為九十年代香港報攤上最常見嘅青年週刊之一。",
+    "cross_link_hint": "創刊嗰個 9 月，香港亦舉行咗立法局史上首次地區直選。",
+    "puzzle_keyword": "壹本便利",
+    "puzzle_clue": "壹傳媒青年週刊，中文名四個字，英文叫 Easy Finder"
+  },
+  {
+    "id": "ev-1991-legco",
+    "year": 1991,
+    "month": 9,
+    "region": "HK",
+    "category": "HK_News",
+    "title": "香港立法局舉行史上首次直接選舉",
+    "summary": "立法局功能界別選舉於 9 月 12 日舉行，地區直選則於 9 月 15 日進行，係香港歷史上首次由市民直接選出立法局議員。民主派聯盟在 18 個地區議席中取得 16 席，標誌香港政制踏入新階段。",
+    "cross_link_hint": "同一個月，《壹本便利》創刊，街頭投票同報攤潮流一齊改寫九十年代香港日常。",
+    "puzzle_keyword": "立法局直選",
+    "puzzle_clue": "1991 年香港第一次由市民投票選立法機關地區議席，當時個議會仲叫呢三個字開頭"
+  },
+  {
+    "id": "ev-1991-powerbook",
+    "year": 1991,
+    "month": 10,
+    "region": "US",
+    "category": "Hardware",
+    "title": "Apple 推出 PowerBook 手提電腦系列",
+    "summary": "Apple 於 10 月 21 日在拉斯維加斯電腦展發布 PowerBook 100、140 同 170，採用掌托同內置軌跡球設計，重新定義手提電腦外形。PowerBook 系列成為九十年代最受歡迎嘅流動 Mac，一直沿用至 2006 年先被 MacBook 取代。",
+    "cross_link_hint": "呢部掌托式手提電腦登場嘅秋天，開源世界先後有 Python 同 Linux 誕生。",
+    "puzzle_keyword": "POWERBOOK",
+    "puzzle_clue": "Apple 九十年代嗰款經典手提電腦系列名，後嚟先改叫 MacBook"
+  },
+  {
+    "id": "ev-1991-soviet-end",
+    "year": 1991,
+    "month": 12,
+    "region": "Global",
+    "category": "Global_News",
+    "title": "蘇聯正式解體冷戰時代落幕",
+    "summary": "12 月 26 日，蘇聯最高蘇維埃通過決議，正式結束蘇維埃社會主義共和國聯盟。十五個加盟共和國成為主權國家，延續近半世紀嘅冷戰格局至此終結。",
+    "cross_link_hint": "年初先打完波斯灣戰爭，年尾超級大國解體，1991 年成為二十世紀政治版圖嘅分水嶺。",
+    "puzzle_keyword": "蘇聯解體",
+    "puzzle_clue": "1991 年聖誕節後正式消失嘅超級大國，由十五個加盟共和國分裂出嚟"
+  }
+]
