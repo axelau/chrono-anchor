@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ev-2000-win2000",
+    "year": 2000,
+    "month": 2,
+    "region": "US",
+    "category": "IT_Tech",
+    "title": "Microsoft Windows 2000 全球正式推出",
+    "summary": "Microsoft 於 2 月 17 日宣布 Windows 2000 Professional、Server 同 Advanced Server 在六十多個國家正式供貨。呢套建基於 NT 核心嘅系統，成為企業同專業用戶在 Windows XP 之前最重要嘅穩定平台。",
+    "cross_link_hint": "出街後一個月，納斯達克指數見頂，二千年科技熱潮同新一代視窗系統喺同一個春天相遇。",
+    "puzzle_keyword": "WIN2000",
+    "puzzle_clue": "Microsoft 在千禧年推出、建基於 NT 核心嘅視窗版本，名稱就係年份"
+  },
+  {
+    "id": "ev-2000-ps2",
+    "year": 2000,
+    "month": 3,
+    "region": "JP",
+    "category": "JP_Gaming",
+    "title": "Sony PlayStation 2 於日本發售",
+    "summary": "Sony 於 3 月 4 日在日本推出 PlayStation 2，既可玩遊戲，亦可播放 DVD，令許多家庭把它當成平價影碟機一併買入。PS2 其後成為史上最暢銷嘅家用遊戲主機之一，亦大幅加速 DVD 格式普及。",
+    "cross_link_hint": "同年 4 月 USB 2.0 規格出台，客廳主機同電腦接駁速度都喺 2000 年換代。",
+    "puzzle_keyword": "PS2",
+    "puzzle_clue": "Sony 第二代家用主機常見簡稱，三個字元，可以插碟播電影"
+  },
+  {
+    "id": "ev-2000-nasdaq",
+    "year": 2000,
+    "month": 3,
+    "region": "US",
+    "category": "Global_News",
+    "title": "納斯達克指數見頂科網泡沫開始爆破",
+    "summary": "納斯達克綜合指數於 3 月 10 日收市見 5,048 點歷史高位，隨後科技股大幅回落，標誌九十年代末科網泡沫進入爆破階段。呢場金融震盪影響全球投資市場，亦改寫互聯網公司嘅融資同生存方式。",
+    "cross_link_hint": "同一個春天 Windows 2000 同 PS2 相繼上市，科技產品繼續出新，股市卻開始轉向。",
+    "puzzle_keyword": "科網泡沫",
+    "puzzle_clue": "2000 年春天納斯達克見頂後爆破嘅那場互聯網股票熱潮，香港慣稱呢四個字"
+  },
+  {
+    "id": "ev-2000-literary-century",
+    "year": 2000,
+    "month": 4,
+    "region": "HK",
+    "category": "HK_Magazines",
+    "title": "香港純文學雜誌《文學世紀》創刊",
+    "summary": "《文學世紀》於 2000 年 4 月在香港創刊，內容包括文學評論、書評、人物專訪同創作。佢為千禧年代香港純文學刊物再添一個平台，記錄本地文藝在報刊市場以外嘅持續出版。",
+    "cross_link_hint": "創刊同一個春天，王家衛稍後在秋季推出《花樣年華》，文學刊物同電影都在回望二十世紀嘅香港。",
+    "puzzle_keyword": "文學世紀",
+    "puzzle_clue": "2000 年創刊嘅香港純文學雜誌名，四個字，把寫作同一個一百年單位放在一齊"
+  },
+  {
+    "id": "ev-2000-usb2",
+    "year": 2000,
+    "month": 4,
+    "region": "US",
+    "category": "Hardware",
+    "title": "USB 2.0 規格發布大幅提升傳輸速度",
+    "summary": "USB-IF 於 4 月 27 日發布 USB 2.0 規格，新增 Hi-Speed 模式，傳輸速率遠高於 1996 年嘅 USB 1.0。呢個升級令外置硬碟、燒錄器同數碼相機更易接駁，成為二千年代電腦周邊嘅主流介面。",
+    "cross_link_hint": "四年前先有 USB 1.0，2000 年再加速；同年日本亦出現可拍照並以電郵傳送相片嘅手機。",
+    "puzzle_keyword": "USB2",
+    "puzzle_clue": "2000 年發布、比初代快好多嘅 USB 規格常見寫法，後面加個數字"
+  },
+  {
+    "id": "ev-2000-yugioh",
+    "year": 2000,
+    "month": 4,
+    "region": "JP",
+    "category": "JP_Anime",
+    "title": "《遊戲王—怪獸之決鬥》電視動畫首播",
+    "summary": "改編高橋和希漫畫嘅《遊☆戯☆王デュエルモンスターズ》於 4 月 18 日在東京電視台系列首播。卡片對決同「遊戲王」卡牌在香港校園迅速流行，成為千禧年代最受注目嘅集換式卡牌動畫之一。",
+    "cross_link_hint": "同年 10 月《犬夜叉》開播，卡片對決同穿越戰國嘅冒險，一齊佔據 2000 年嘅放課後時段。",
+    "puzzle_keyword": "遊戲王",
+    "puzzle_clue": "遊城十代之前、武藤遊戲用千年積木決鬥嘅那套動畫，香港常簡稱呢三個字"
+  },
+  {
+    "id": "ev-2000-legco",
+    "year": 2000,
+    "month": 9,
+    "region": "HK",
+    "category": "HK_News",
+    "title": "香港舉行回歸後第二屆立法會選舉",
+    "summary": "9 月 10 日，香港舉行第二屆立法會選舉，係回歸後第二次換屆投票。選舉延續功能界別同地區直選並存嘅制度，成為觀察千禧年代香港政治參與同議會格局嘅重要節點。",
+    "cross_link_hint": "同一個 9 月，王家衛《花樣年華》在香港上映，票站同戲院都記下 2000 年秋天嘅城市面貌。",
+    "puzzle_keyword": "立法會選舉",
+    "puzzle_clue": "2000 年 9 月舉行、回歸後第二次換屆嘅香港議會投票，四個字再加「選舉」都得，常用呢五個字"
+  },
+  {
+    "id": "ev-2000-in-the-mood",
+    "year": 2000,
+    "month": 9,
+    "region": "HK",
+    "category": "HK_News",
+    "title": "王家衛《花樣年華》在香港上映",
+    "summary": "王家衛執導、梁朝偉同張曼玉主演嘅《花樣年華》於 9 月 29 日在香港上映。影片以 1960 年代香港為背景，先於康城影展獲得好評，梁朝偉更成為首名奪得康城影帝嘅香港男演員，作品其後被視為華語電影經典。",
+    "cross_link_hint": "上映同一個秋天，立法會舉行第二屆選舉，銀幕上嘅舊日香港同當下嘅城市政治並置。",
+    "puzzle_keyword": "花樣年華",
+    "puzzle_clue": "梁朝偉同張曼玉行樓梯、配上旗袍同慢搖爵士樂嗰套王家衛電影名"
+  },
+  {
+    "id": "ev-2000-inuyasha",
+    "year": 2000,
+    "month": 10,
+    "region": "JP",
+    "category": "JP_Anime",
+    "title": "《犬夜叉》電視動畫正式首播",
+    "summary": "改編高橋留美子漫畫嘅《犬夜叉》於 10 月 16 日在讀賣電視同日本電視網開播，由Sunrise製作。現代少女戈薇穿越到戰國時代同半妖犬夜叉相遇嘅故事，在香港成為千禧年代極受歡迎嘅長篇冒險動畫。",
+    "cross_link_hint": "同年春天先有《遊戲王》帶起卡牌熱，秋天《犬夜叉》再以穿越戰國嘅故事承接少年動畫時段。",
+    "puzzle_keyword": "犬夜叉",
+    "puzzle_clue": "一戴上四魂之玉就會變身、頭髮變白嘅半妖男主角，亦係套動畫嘅標題"
+  },
+  {
+    "id": "ev-2000-jsh04",
+    "year": 2000,
+    "month": 11,
+    "region": "JP",
+    "category": "Hardware",
+    "title": "夏普 J-SH04 開創相機手機時代",
+    "summary": "夏普為 J-PHONE 製造嘅 J-SH04 於 11 月 1 日在日本發售，機背內置約十一萬像素鏡頭，可拍攝相片並以電郵傳送。佢被視為世界上首款真正普及嘅相機手機之一，為後來「寫真電郵」同智能手機鏡頭奠基。",
+    "cross_link_hint": "同年 Sony 用 PS2 把 DVD 帶進客廳，夏普就把相機塞進手機，消費電子喺 2000 年兩路整合。",
+    "puzzle_keyword": "J-SH04",
+    "puzzle_clue": "2000 年日本 J-PHONE 推出、機背有鏡頭嘅夏普手機型號，一個字母加一串型號"
+  }
+]
