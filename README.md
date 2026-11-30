@@ -1,7 +1,14 @@
 # ChronoAnchor 時間錨點
 
-1990–2027 嘅靜態年份誌。`index.html` 只係頁殼；事件內文喺 `data/index.json` 同 `data/YYYY.json`，由瀏覽器即時讀取。未有檔案嘅年份喺時間線上顯示為待補。
+1990–2027 嘅時間軸同記憶遊樂場。介面係 React 單頁應用；事件內文喺 `data/index.json` 同 `data/YYYY.json`，由瀏覽器即時讀取，唔會寫死喺程式入面。
 
 線上：https://axelau.github.io/chrono-anchor/
 
-GitHub Pages 來源係 `main` 分支、資料夾 `/`。網站沒有編譯步驟；因為呢個倉庫嘅 Pages 用 Actions 部署，`.github/workflows/pages.yml` 只係將靜態檔原樣發佈。
+本地：
+
+```bash
+npm ci
+npm run dev
+```
+
+`npm run build` 會將 `data/` 複製去 `public/data/`，再用 Vite 打包。GitHub Pages 由 `.github/workflows/pages.yml` 建置 `dist/` 後發佈，網站根路徑係 `/chrono-anchor/`。
