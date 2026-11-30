@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>ChronoAnchor 時間錨點</title>
+  <meta name="description" content="ChronoAnchor 時間錨點：1990 至 2027 年的年份誌。事件由 data/ 即時載入。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到內容</a>
+
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <div class="brand">
+        <svg class="mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="2.2"></circle>
+          <path d="M24 11.2V34M14 18h20" fill="none" stroke="currentColor" stroke-width="2.2"></path>
+          <path d="M8 28c1.5 8 7.5 11 16 11s14.5-3 16-11" fill="none" stroke="currentColor" stroke-width="2.2"></path>
+        </svg>
+        <div>
+          <p class="eyebrow" id="range-label">1990–2027</p>
+          <h1>
+            <span class="brand-en">ChronoAnchor</span>
+            <span class="brand-zh">時間錨點</span>
+          </h1>
+        </div>
+      </div>
+      <p class="lede">由 1990 走到 2027。揀一個年份睇記事，亦可以用地區同分類收窄。未有檔案嘅年份會標明待補。</p>
+      <p class="coverage" id="coverage"></p>
+    </div>
+  </header>
+
+  <div class="yearbar">
+    <nav class="wrap" id="year-nav" aria-label="年份"></nav>
+  </div>
+
+  <div class="wrap">
+    <form class="filters" id="filters">
+      <div class="field">
+        <label for="filter-region">地區</label>
+        <select id="filter-region" name="region">
+          <option value="">全部</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="filter-category">分類</label>
+        <select id="filter-category" name="category">
+          <option value="">全部</option>
+        </select>
+      </div>
+      <button type="button" id="filter-clear">清除篩選</button>
+    </form>
+
+    <p id="status" class="status" role="status">正在讀取年份目錄…</p>
+
+    <main id="content" class="layout">
+      <section id="year-panel" class="year-panel" hidden>
+        <header class="year-head">
+          <h2 id="year-heading" class="year-heading"></h2>
+          <p id="year-kicker" class="year-kicker"></p>
+        </header>
+        <p id="empty-note" class="empty" hidden></p>
+        <ol id="event-list" class="events"></ol>
+      </section>
+
+      <section id="quiz" class="quiz" hidden aria-labelledby="quiz-heading">
+        <div class="quiz-top">
+          <h2 id="quiz-heading">輕量複習</h2>
+          <p id="quiz-score" class="quiz-score"></p>
+        </div>
+        <p id="quiz-clue" class="clue"></p>
+        <form id="quiz-form" class="quiz-form">
+          <label class="answer-label" for="quiz-answer">答案</label>
+          <input id="quiz-answer" name="answer" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="done">
+          <div class="quiz-actions">
+            <button type="submit" id="quiz-check">核對</button>
+            <button type="button" id="quiz-reveal">睇答案</button>
+            <button type="button" id="quiz-next">抽一題</button>
+          </div>
+        </form>
+        <p id="quiz-feedback" class="feedback" role="status"></p>
+        <button type="button" class="text-button" id="quiz-reset">清除複習紀錄</button>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>ChronoAnchor 時間錨點。事件只由 <code>data/index.json</code> 同各年 JSON 讀取，複習紀錄留喺呢部裝置。</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">要開啟 JavaScript，先載入到 data/ 入面嘅年份。</p>
+  </noscript>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

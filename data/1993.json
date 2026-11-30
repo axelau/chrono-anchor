@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ev-1993-mosaic",
+    "year": 1993,
+    "month": 1,
+    "region": "US",
+    "category": "IT_Tech",
+    "title": "NCSA Mosaic 瀏覽器公開令萬維網普及",
+    "summary": "伊利諾伊大學 NCSA 嘅 Marc Andreessen 同 Eric Bina，於 1 月 23 日公布 Mosaic 0.5 版，並於 4 月推出 1.0。佢係首款在同一視窗將圖片同文字一齊顯示嘅普及瀏覽器，令萬維網走出實驗室、進入個人電腦。",
+    "cross_link_hint": "同年年底《Doom》經互聯網散佈，瀏覽器同遊戲一齊示範咗個人電腦連網嘅威力。",
+    "puzzle_keyword": "MOSAIC",
+    "puzzle_clue": "1993 年令全球資訊網普及嘅瀏覽器名，英文解「鑲嵌畫」，後來啟發 Netscape"
+  },
+  {
+    "id": "ev-1993-starfox",
+    "year": 1993,
+    "month": 2,
+    "region": "JP",
+    "category": "JP_Gaming",
+    "title": "《Star Fox》於日本超級任天堂發售",
+    "summary": "任天堂於 2 月 21 日推出《Star Fox》（日版《スターフォックス》），並為超任加入 Super FX 協處理晶片，實現當代少見嘅即時 3D 多邊形射擊。狐狸麥雲駕駛 Arwing 嘅故事，成為任天堂 3D 遊戲嘅早期里程碑。",
+    "cross_link_hint": "同年年底，世嘉街機《Virtua Fighter》亦用 3D 多邊形改寫格鬥遊戲，客廳同街機一齊踏入立體年代。",
+    "puzzle_keyword": "STARFOX",
+    "puzzle_clue": "超任用 Super FX 晶片跑 3D 嘅狐狸主角射擊遊戲英文名"
+  },
+  {
+    "id": "ev-1993-pentium",
+    "year": 1993,
+    "month": 3,
+    "region": "US",
+    "category": "Hardware",
+    "title": "Intel 正式推出 Pentium 處理器",
+    "summary": "Intel 於 3 月 22 日推出第五代 x86 處理器 Pentium，以超標量架構同時執行多條指令，大幅提升個人電腦運算同多媒體表現。Pentium 品牌往後十多年都係 Intel 旗艦系列嘅代名詞。",
+    "cross_link_hint": "同一年 Mosaic 令上網變得容易，更快嘅 Pentium 個人電腦就成為上網站嘅新機器。",
+    "puzzle_keyword": "PENTIUM",
+    "puzzle_clue": "Intel 1993 年第五代處理器商標名，好多香港人當時讀成「奔騰」"
+  },
+  {
+    "id": "ev-1993-exam",
+    "year": 1993,
+    "month": 6,
+    "region": "HK",
+    "category": "HK_Magazines",
+    "title": "香港漫畫週刊《EX-am》創刊",
+    "summary": "文化傳信於 6 月 23 日創刊《EX-am》週刊，係香港首本獲日本集英社正式授權連載《週刊少年 Jump》作品嘅雜誌，創刊號包括《龍珠 Z》等。正版授權漫畫週刊從此走入香港報攤，影響一整代漫畫讀者。",
+    "cross_link_hint": "同年稍後香港有線電視啟播，漫畫週刊同收費電視都喺呢一年擴充年輕人嘅娛樂選擇。",
+    "puzzle_keyword": "EX-am",
+    "puzzle_clue": "九十年代文化傳信連載龍珠嘅香港少年漫畫週刊名，英文睇落好似考試"
+  },
+  {
+    "id": "ev-1993-shinchan-movie",
+    "year": 1993,
+    "month": 7,
+    "region": "JP",
+    "category": "JP_Anime",
+    "title": "《蠟筆小新》首部劇場版在日本上映",
+    "summary": "《蠟筆小新：動感超人VS高衩魔王》於 7 月 24 日在日本上映，係系列第一部劇場版。小新同動感超人嘅故事把電視動畫推進戲院，亦令呢個角色進一步成為九十年代東亞流行符號。",
+    "cross_link_hint": "電視版前一年先開播，呢年就殺入戲院；再過幾個月，《灌籃高手》動畫亦接手放課後時段。",
+    "puzzle_keyword": "動感超人",
+    "puzzle_clue": "蠟筆小新第一套劇場版入面，小新最崇拜嗰個披風英雄名"
+  },
+  {
+    "id": "ev-1993-slamdunk",
+    "year": 1993,
+    "month": 10,
+    "region": "JP",
+    "category": "JP_Anime",
+    "title": "《灌籃高手》電視動畫正式首播",
+    "summary": "改編井上雄彦漫畫嘅《SLAM DUNK》於 10 月 16 日在朝日電視台系列首播，由東映製作。櫻木花道同湘北高校籃球隊嘅故事，在香港同華語地區長期以《灌籃高手》之名成為體育動畫經典。",
+    "cross_link_hint": "同月稍後，香港有線電視啟播，動漫同二十四小時新聞都喺呢個秋天進入更多家庭。",
+    "puzzle_keyword": "灌籃高手",
+    "puzzle_clue": "櫻木花道同流川楓嗰套籃球動畫，香港最通行嘅中文名"
+  },
+  {
+    "id": "ev-1993-cabletv",
+    "year": 1993,
+    "month": 10,
+    "region": "HK",
+    "category": "HK_News",
+    "title": "九倉有線電視正式啟播",
+    "summary": "九倉有線電視於 10 月 31 日開播，初期以微波覆蓋沙田及荃灣，並開設香港電視史上第一條二十四小時新聞頻道。收費電視為香港帶嚟多頻道選擇，改變往後幾十年嘅收視習慣。",
+    "cross_link_hint": "啟播同一個 10 月，日本《灌籃高手》動畫開播，新聞台同動漫都成為九十年代黃昏打發時間嘅新選擇。",
+    "puzzle_keyword": "有線電視",
+    "puzzle_clue": "1993 年由九龍倉開辦、香港第一個收費電視廣播，日常簡稱呢四個字"
+  },
+  {
+    "id": "ev-1993-eu",
+    "year": 1993,
+    "month": 11,
+    "region": "EU",
+    "category": "Global_News",
+    "title": "《馬城條約》生效歐洲聯盟正式成立",
+    "summary": "1992 年簽署嘅《馬城條約》於 11 月 1 日正式生效，歐洲共同體由此過渡為歐洲聯盟。歐盟公民身份同共同外交等新機制開始運作，歐洲統合進入新階段。",
+    "cross_link_hint": "呢份條約前一年先喺馬斯特里赫特簽署，1993 年先真正令「歐盟」呢個名稱落地。",
+    "puzzle_keyword": "歐盟成立",
+    "puzzle_clue": "1993 年 11 月《馬城條約》生效後，歐洲共同體改用嘅呢個新聯盟簡稱加埋動作"
+  },
+  {
+    "id": "ev-1993-doom",
+    "year": 1993,
+    "month": 12,
+    "region": "US",
+    "category": "IT_Tech",
+    "title": "《Doom》發布開創第一身射擊遊戲潮流",
+    "summary": "id Software 於 12 月 10 日發布《Doom》，先以 shareware 形式在 Usenet 流傳。即時 3D 迷宮、網絡對戰同玩家自行改關（mod），令佢迅速成為個人電腦上最有影響力嘅遊戲之一。",
+    "cross_link_hint": "同年年初 Mosaic 先打開圖文網頁，年尾《Doom》就示範點樣用網絡散佈軟件。",
+    "puzzle_keyword": "DOOM",
+    "puzzle_clue": "1993 年 id Software 嗰款經典第一身射擊遊戲，英文名四個字母，解「末日」"
+  },
+  {
+    "id": "ev-1993-virtua-fighter",
+    "year": 1993,
+    "month": 12,
+    "region": "JP",
+    "category": "JP_Gaming",
+    "title": "世嘉《Virtua Fighter》街機版登場",
+    "summary": "世嘉於 1993 年 12 月推出街機格鬥作《Virtua Fighter》，以即時 3D 多邊形人物對打，開創立體格鬥類型。佢同年底個人電腦上嘅《Doom》一齊，標誌 1993 年係 3D 遊戲走入大眾視野嘅一年。",
+    "cross_link_hint": "同年 2 月超任《Star Fox》先用晶片跑 3D 射擊，年尾世嘉就用街機 3D 格鬥接棒。",
+    "puzzle_keyword": "VF",
+    "puzzle_clue": "世嘉 1993 年街機 3D 格鬥開山作，玩家常簡稱嘅兩個英文字母"
+  }
+]
