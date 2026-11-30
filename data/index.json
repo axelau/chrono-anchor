@@ -299,9 +299,17 @@
     {
       "year": 2006,
       "file": "data/2006.json",
-      "count": 0,
-      "categories": [],
-      "status": "pending"
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
     },
     {
       "year": 2007,
@@ -336,16 +344,32 @@
     {
       "year": 2009,
       "file": "data/2009.json",
-      "count": 0,
-      "categories": [],
-      "status": "pending"
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
     },
     {
       "year": 2010,
       "file": "data/2010.json",
-      "count": 0,
-      "categories": [],
-      "status": "pending"
+      "count": 10,
+      "categories": [
+        "Global_News",
+        "HK_Magazines",
+        "HK_News",
+        "Hardware",
+        "IT_Tech",
+        "JP_Anime",
+        "JP_Gaming"
+      ],
+      "status": "ready"
     },
     {
       "year": 2011,
