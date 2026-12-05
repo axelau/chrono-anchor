@@ -224,7 +224,7 @@
     {
       "year": 2001,
       "file": "data/2001.json",
-      "count": 29,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -239,7 +239,7 @@
     {
       "year": 2002,
       "file": "data/2002.json",
-      "count": 10,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -254,7 +254,7 @@
     {
       "year": 2003,
       "file": "data/2003.json",
-      "count": 22,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -269,7 +269,7 @@
     {
       "year": 2004,
       "file": "data/2004.json",
-      "count": 10,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -284,7 +284,7 @@
     {
       "year": 2005,
       "file": "data/2005.json",
-      "count": 10,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -299,7 +299,7 @@
     {
       "year": 2006,
       "file": "data/2006.json",
-      "count": 10,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -314,7 +314,7 @@
     {
       "year": 2007,
       "file": "data/2007.json",
-      "count": 20,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -329,7 +329,7 @@
     {
       "year": 2008,
       "file": "data/2008.json",
-      "count": 20,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -344,7 +344,7 @@
     {
       "year": 2009,
       "file": "data/2009.json",
-      "count": 10,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
@@ -359,7 +359,7 @@
     {
       "year": 2010,
       "file": "data/2010.json",
-      "count": 10,
+      "count": 50,
       "categories": [
         "Global_News",
         "HK_Magazines",
